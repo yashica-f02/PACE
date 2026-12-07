@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Build & packaging outputs
+build/
+dist/
+Frontend/build/
+Frontend/dist/
+Backend/build/
+Backend/dist/
+*.manifest
+*.log
+
+# Offline voice & speech recognition models / weights / audio checkpoints
+models/
+*.onnx
+*.onnx.data
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.wav
+*.mp3
+
+# Local user config & IDE files
+settings.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
