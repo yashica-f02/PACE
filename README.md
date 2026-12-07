@@ -23,7 +23,7 @@
 ### 1. Clone and install dependencies (Python 3.12+)
 
 ```powershell
-git clone <your-repo-url>
+git clone https://github.com/yashica-f02/PACE.git
 cd PaceWrite
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
